@@ -31,4 +31,4 @@ Le projet inclut une suite de tests PHPUnit (19 tests de fonctionnalités, 2 tes
 
 ## Auteur
 
-Projet réalisé par AG dans le cadre de la formation OIF DCLIC.
+Projet réalisé par Juste Vivien Agbo dans le cadre de la formation OIF DCLIC.
