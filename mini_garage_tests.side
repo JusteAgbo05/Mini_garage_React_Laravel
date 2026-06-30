@@ -1,0 +1,113 @@
+{
+  "id": "f7e5aa28-02c9-4f43-83e3-2b3e83626f35",
+  "version": "2.0",
+  "name": "mini_garage_tests",
+  "url": "http://localhost:5173",
+  "tests": [{
+    "id": "0297dfea-b02c-41f2-90b9-fe6eb5f6aa3e",
+    "name": "Untitled",
+    "commands": []
+  }, {
+    "id": "b30a2ee4-75ca-40d9-9b26-7388a17cfc05",
+    "name": "login_succes_affichage_dashboard",
+    "commands": [{
+      "id": "feb91358-7f38-413e-a3b8-62f34559e487",
+      "comment": "",
+      "command": "open",
+      "target": "/login",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7c9f20a1-18f0-46ab-a8eb-3f6a34ba034e",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "id=email",
+      "targets": [],
+      "value": "5000"
+    }, {
+      "id": "2c0d544d-f431-472a-8b15-cf00b4133407",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var nativeInputValueSetter=Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set;var e=document.getElementById('email');nativeInputValueSetter.call(e,'admin@minigarage.com');e.dispatchEvent(new Event('input',{bubbles:true}));var p=document.getElementById('password');nativeInputValueSetter.call(p,'password123');p.dispatchEvent(new Event('input',{bubbles:true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "32155b72-6075-4f15-8cf9-e5535c8cff5c",
+      "comment": "",
+      "command": "click",
+      "target": "css=button[type=\"submit\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9abb092b-870f-4f97-b9d3-4cec0c7be852",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=h2",
+      "targets": [],
+      "value": "5000"
+    }, {
+      "id": "be3f93c3-a0c5-4fda-8b67-56fcd293060f",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=h2",
+      "targets": [],
+      "value": "Tableau de bord"
+    }]
+  }, {
+    "id": "7b4ae09e-3182-49c7-aae8-20dff80fcf11",
+    "name": "login_echec_identifiants_invalides",
+    "commands": [{
+      "id": "7c5a3eff-37c7-4732-9456-bf229e4d7b6c",
+      "comment": "",
+      "command": "open",
+      "target": "/login",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "122c2625-f48a-4f31-9a4c-a5b6b3d67f8e",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "id=email",
+      "targets": [],
+      "value": "30000"
+    }, {
+      "id": "1034d020-8a05-4025-aab0-8f66d20be595",
+      "comment": "",
+      "command": "executeScript",
+      "target": "var nativeInputValueSetter=Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set;var e=document.getElementById('email');nativeInputValueSetter.call(e,'faux@example.com');e.dispatchEvent(new Event('input',{bubbles:true}));var p=document.getElementById('password');nativeInputValueSetter.call(p,'mauvais_mdp');p.dispatchEvent(new Event('input',{bubbles:true}));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "960ad467-5226-4533-bb68-1a1abc1762dc",
+      "comment": "",
+      "command": "click",
+      "target": "css=button[type=\"submit\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cd646bff-5086-4049-81a6-b856c3dfbd2c",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=.alert.alert-danger",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "fc97c794-3095-45eb-93ca-61b6b40fd656",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.alert.alert-danger",
+      "targets": [],
+      "value": "Identifiants incorrects. Veuillez reessayer."
+    }]
+  }],
+  "suites": [{
+    "id": "de577f01-22a7-412e-b3ad-474804474fa9",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["0297dfea-b02c-41f2-90b9-fe6eb5f6aa3e"]
+  }],
+  "urls": ["http://localhost:5173/"],
+  "plugins": []
+}
